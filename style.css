@@ -13,3 +13,17 @@ li { padding: 6px 0; }
 footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.92rem; }
 nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
 nav a { padding: 10px 0; }
+.langs { margin-bottom: 36px; font-size: 0.95rem; }
+.langs a { color: var(--soft); }
+.langs a[aria-current] { color: var(--ink); font-weight: 700; text-decoration: none; }
+.mark { width: 104px; height: auto; fill: none; stroke: currentColor; stroke-width: 7; stroke-linecap: round; }
+.lead { font-size: 1.15rem; }
+.soon { padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; color: var(--soft); }
+.stores a { display: inline-block; margin: 0 12px 8px 0; padding: 12px 22px; border-radius: 12px; background: var(--ink); color: var(--paper); font-weight: 700; text-decoration: none; }
+main ul { padding-left: 1.2em; }
+:lang(my), :lang(ne) { line-height: 1.85; }
+:lang(my) { font-family: "Noto Sans Myanmar", "Myanmar Sangam MN", "Myanmar Text", system-ui, sans-serif; }
+:lang(zh-Hans) { font-family: -apple-system, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+h1:lang(my), h1:lang(ne) { line-height: 1.5; }
+h1:lang(ja) { word-break: auto-phrase; }
+h2 + ul { margin-top: 0.2em; }
