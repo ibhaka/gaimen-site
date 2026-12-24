@@ -1,3 +1,3 @@
 # Kirikae Note: legal, support and introduction pages
 
-Published at https://ibhaka.github.io/gaimen-site/. Privacy policy, terms of use and support page in English and Japanese, and a short introduction to the app in eight languages. Generated files: edit the source, not this repository.
+Published at https://ibhaka.github.io/gaimen-site/. Privacy policy, terms of use, support page and withdrawal form in 14 languages, introductions to the app for four places, a guide to the licence conversion and the scoring of the driving test in eight languages. Generated files: edit the source, not this repository.
